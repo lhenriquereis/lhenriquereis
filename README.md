@@ -19,8 +19,9 @@ I work at the intersection of business, technology and data, building practical 
 | [Inventory Intelligence](https://github.com/lhenriquereis/inventory-intelligence) | Historical inventory analysis and actionable stock availability metrics. | Python, SQL, SQLite, Streamlit |
 | [Public Procurement Intelligence](https://github.com/lhenriquereis/public-procurement-intelligence) | Public procurement analysis, B2G opportunity scoring and CRM-ready exports. | Python, REST API, SQLite, Streamlit |
 | [E-commerce Finance Automation](https://github.com/lhenriquereis/ecommerce-finance-automation) | Automated cash-flow tracking, monthly reporting and partner-level financial visibility. | JavaScript, Google Apps Script, Google Sheets |
+| [Urban Intelligence Platform](https://github.com/lhenriquereis/urban-intelligence-platform) | Municipal market screening, geographic analysis and commercial territory planning with a configurable scoring model. | Python, IBGE API, SQLite, Plotly, Streamlit |
 
-All four projects include automated tests and GitHub Actions workflows. Portfolio demonstrations use synthetic or public data, with no private business records or credentials.
+All five projects include automated tests and GitHub Actions workflows. Portfolio demonstrations use synthetic or public data, with no private business records or credentials.
 
 ### Technical Skills
 
@@ -33,7 +34,7 @@ All four projects include automated tests and GitHub Actions workflows. Portfoli
 
 ### Currently Learning & Building
 
-- Urban Intelligence Platform — public-data analytics for urban and commercial decision-making (planned)
+- Expanding Urban Intelligence Platform — live IBGE validation and future neighborhood-level datasets
 - AI Agents and RAG (Retrieval-Augmented Generation)
 - AI-powered sales analytics and revenue workflows
 
