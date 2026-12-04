@@ -17,7 +17,7 @@ I work at the intersection of business, technology and data, building practical 
 
 A human-in-the-loop RevOps workflow prototype that extracts six commercial properties from fictional sales calls, validates transcript evidence, requests human approval, and updates a simulated CRM with an audit trail. The portfolio reconstruction uses offline rules or manually supplied LLM JSON and simulated integrations, without employer data or paid APIs.
 
-[Source code and architecture](https://github.com/lhenriquereis/ai-sales-call-intelligence) · [Automated tests](https://github.com/lhenriquereis/ai-sales-call-intelligence/actions)
+[**Live Demo — Try the application**](https://lhenriquereis-sales-intelligence.streamlit.app/) · [Source code and architecture](https://github.com/lhenriquereis/ai-sales-call-intelligence) · [Automated tests](https://github.com/lhenriquereis/ai-sales-call-intelligence/actions)
 
 ### Featured Projects
 
